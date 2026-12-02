@@ -1,0 +1,147 @@
+
+Hello everyone!
+
+Here are some contact details:
+
+Jay: jayrohit@gmail.com
+Parth: parth123@gmail.com
+Sujal: sujal@example.com
+Support: support@company.in
+
+You can also contact us at:
+info@website.com
+admin@website.org
+
+Repeated email addresses:
+jayrohit@gmail.com
+support@company.in
+
+Thank you!
+
+
+
+==================================================
+          COMPANY CONTACT DIRECTORY
+==================================================
+
+Welcome to ABC Technologies Pvt. Ltd.
+
+This document contains employee, department,
+customer, and support contact information.
+
+--------------------------------------------------
+1. MANAGEMENT TEAM
+--------------------------------------------------
+
+CEO: rahul.sharma@abctech.com
+CTO: amit.patel@abctech.com
+HR Manager: priya.mehra@abctech.in
+Project Manager: rohit.verma@abctech.org
+Finance Head: finance@abctech.com
+
+--------------------------------------------------
+2. DEVELOPMENT DEPARTMENT
+--------------------------------------------------
+
+Frontend Developer: frontend.dev@gmail.com
+Backend Developer: backend.dev@gmail.com
+Python Developer: python.team@outlook.com
+Java Developer: java.dev@yahoo.com
+Full Stack Developer: fullstack@abctech.in
+Software Tester: testing.team@gmail.com
+
+--------------------------------------------------
+3. HUMAN RESOURCES
+--------------------------------------------------
+
+Recruitment: recruitment@abctech.com
+Career Support: careers@abctech.in
+Internship Team: internships@abctech.org
+Training Department: training.team@gmail.com
+
+For internship-related queries, contact
+internships@abctech.org.
+
+--------------------------------------------------
+4. CUSTOMER SUPPORT
+--------------------------------------------------
+
+General Support: support@abctech.com
+Technical Support: tech.support@abctech.in
+Customer Care: customercare@gmail.com
+Feedback: feedback@abctech.org
+Complaints: complaints@abctech.com
+
+--------------------------------------------------
+5. CLIENT CONTACTS
+--------------------------------------------------
+
+Client 1: contact@clientone.com
+Client 2: admin@clienttwo.in
+Client 3: business@clientthree.org
+Client 4: hello@startup.com
+Client 5: info@company.net
+
+--------------------------------------------------
+6. ADDITIONAL CONTACT INFORMATION
+--------------------------------------------------
+
+For business inquiries, write to
+business@abctech.com.
+
+For technical assistance, contact
+helpdesk@abctech.in or support@abctech.com.
+
+For recruitment, contact recruitment@abctech.com.
+
+For general information, email info@abctech.com.
+
+--------------------------------------------------
+7. DUPLICATE EMAIL TESTING
+--------------------------------------------------
+
+rahul.sharma@abctech.com
+amit.patel@abctech.com
+support@abctech.com
+frontend.dev@gmail.com
+recruitment@abctech.com
+info@company.net
+
+--------------------------------------------------
+8. INVALID EMAIL TESTING
+--------------------------------------------------
+
+invalid-email
+missing-at-symbol.com
+user@
+@example.com
+user@domain
+hello world@gmail.com
+abc@@gmail.com
+
+--------------------------------------------------
+9. EMAILS WITH DIFFERENT FORMATS
+--------------------------------------------------
+
+student123@gmail.com
+my.name@yahoo.com
+first_last@outlook.com
+user.name123@company.co.in
+contact+support@gmail.com
+developer_01@technology.org
+
+--------------------------------------------------
+10. FINAL CONTACT DETAILS
+--------------------------------------------------
+
+For any further information, contact:
+
+Email: info@abctech.com
+Support: support@abctech.com
+HR: priya.mehra@abctech.in
+
+Thank you for using ABC Technologies!
+
+==================================================
+                 END OF DOCUMENT
+==================================================
